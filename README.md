@@ -1,14 +1,14 @@
-<p align="center"><img alt="pyhearth - A Python client for Hearth's home API" src="https://raw.githubusercontent.com/alexdlaird/pyhearth/main/docs/logo.png" /></p>
+<p align="center"><img alt="pyhearth - A Python client for Hearth's home API" src="https://raw.githubusercontent.com/inertlabs/pyhearth/main/docs/logo.png" /></p>
 
 [![Version](https://img.shields.io/pypi/v/pyhearth)](https://pypi.org/project/pyhearth)
 [![Python Versions](https://img.shields.io/pypi/pyversions/pyhearth.svg)](https://pypi.org/project/pyhearth)
-[![Coverage](https://img.shields.io/codecov/c/github/alexdlaird/pyhearth)](https://codecov.io/gh/alexdlaird/pyhearth)
-[![Build](https://img.shields.io/github/actions/workflow/status/alexdlaird/pyhearth/build.yml)](https://github.com/alexdlaird/pyhearth/actions/workflows/build.yml)
-[![GitHub License](https://img.shields.io/github/license/alexdlaird/pyhearth)](https://github.com/alexdlaird/pyhearth/blob/main/LICENSE)
+[![Coverage](https://img.shields.io/codecov/c/github/inertlabs/pyhearth)](https://codecov.io/gh/inertlabs/pyhearth)
+[![Build](https://img.shields.io/github/actions/workflow/status/inertlabs/pyhearth/build.yml)](https://github.com/inertlabs/pyhearth/actions/workflows/build.yml)
+[![GitHub License](https://img.shields.io/github/license/inertlabs/pyhearth)](https://github.com/inertlabs/pyhearth/blob/main/LICENSE)
 
 `pyhearth` is a Python client for [Hearth](https://www.meethearth.app)'s home API. It posts thermostat and/or room
 sensor readings to a Hearth home with the home's API key, and returns the thermostat setting Hearth answers with.
-It's what [`ha-hearth`](https://github.com/alexdlaird/ha-hearth), Hearth's Home Assistant integration, uses to talk to Hearth.
+It's what [`ha-hearth`](https://github.com/inertlabs/ha-hearth), Hearth's Home Assistant integration, uses to talk to Hearth.
 
 <p align="center">
   <a href="https://apps.apple.com/app/id6816728401"><img src="https://www.meethearth.app/img/app-store-badge.png" alt="Download on the App Store" height="50" /></a>
@@ -63,7 +63,7 @@ the key, `HearthRateLimitedError` when it asks for fewer posts (`meta["retry_aft
 ## Contributing
 
 If you would like to get involved, be sure to review
-the [Contribution Guide](https://github.com/alexdlaird/pyhearth/blob/main/CONTRIBUTING.rst).
+the [Contribution Guide](https://github.com/inertlabs/pyhearth/blob/main/CONTRIBUTING.rst).
 
 Want to contribute financially? If you've found `pyhearth` useful, [sponsorship](https://github.com/sponsors/alexdlaird)
 would also be greatly appreciated!

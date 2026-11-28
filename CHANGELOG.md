@@ -4,21 +4,21 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/alexdlaird/pyhearth/compare/1.1.2...HEAD)
+## [Unreleased](https://github.com/inertlabs/pyhearth/compare/1.1.2...HEAD)
 
-## [1.1.2](https://github.com/alexdlaird/pyhearth/compare/1.1.1...1.1.2) - 2026-11-05
-
-### Fixed
-
-- Stability and bug fixes.
-
-## [1.1.1](https://github.com/alexdlaird/pyhearth/compare/1.1.0...1.1.1) - 2026-10-31
+## [1.1.2](https://github.com/inertlabs/pyhearth/compare/1.1.1...1.1.2) - 2026-11-05
 
 ### Fixed
 
 - Stability and bug fixes.
 
-## [1.1.0](https://github.com/alexdlaird/pyhearth/compare/1.0.2...1.1.0) - 2026-10-26
+## [1.1.1](https://github.com/inertlabs/pyhearth/compare/1.1.0...1.1.1) - 2026-10-31
+
+### Fixed
+
+- Stability and bug fixes.
+
+## [1.1.0](https://github.com/inertlabs/pyhearth/compare/1.0.2...1.1.0) - 2026-10-26
 
 ### Added
 
@@ -27,13 +27,13 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - `HearthClient.home_id` and `check_key()`'s return value: the home the key belongs to, as Hearth names it in
   its `Hearth-Home` header (the same whatever the home's key).
 
-## [1.0.2](https://github.com/alexdlaird/pyhearth/compare/1.0.1...1.0.2) - 2026-10-26
+## [1.0.2](https://github.com/inertlabs/pyhearth/compare/1.0.1...1.0.2) - 2026-10-26
 
 ### Changed
 
 - Documentation improvements.
 
-## [1.0.1](https://github.com/alexdlaird/pyhearth/compare/1.0.0...1.0.1) - 2026-10-26
+## [1.0.1](https://github.com/inertlabs/pyhearth/compare/1.0.0...1.0.1) - 2026-10-26
 
 ### Added
 
@@ -43,12 +43,12 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 - Support for Python 3.10.
 
-## [1.0.0](https://github.com/alexdlaird/pyhearth/compare/0.0.0...1.0.0) - 2026-10-26
+## [1.0.0](https://github.com/inertlabs/pyhearth/compare/0.0.0...1.0.0) - 2026-10-26
 
 ### Added
 
 - First release of `pyhearth`: a client for Hearth's home API (`/v1/bridge` and `/v1/readings`).
 
-## [0.0.0](https://github.com/alexdlaird/pyhearth/tree/0.0.0) - 2026-10-26
+## [0.0.0](https://github.com/inertlabs/pyhearth/tree/0.0.0) - 2026-10-26
 
 - Initial commit.
