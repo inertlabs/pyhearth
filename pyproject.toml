@@ -5,8 +5,8 @@ description = "A Python client for Hearth's home API: post thermostat and room s
 readme = "README.md"
 license = "MIT"
 keywords = ["hearth", "thermostat", "climate", "room-sensors", "home-automation", "daikin", "asyncio"]
-authors = [{ name = "Alex Laird", email = "contact@alexlaird.com" }]
-maintainers = [{ name = "Alex Laird", email = "contact@alexlaird.com" }]
+authors = [{ name = "Inert Labs, LLC", email = "contact@inertlabs.io" }]
+maintainers = [{ name = "Inert Labs, LLC", email = "contact@inertlabs.io" }]
 requires-python = ">=3.11"
 dependencies = [
     "aiohttp>=3.9"
