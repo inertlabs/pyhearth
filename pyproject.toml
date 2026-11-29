@@ -5,8 +5,8 @@ description = "A Python client for Hearth's home API: post thermostat and room s
 readme = "README.md"
 license = "MIT"
 keywords = ["hearth", "thermostat", "climate", "room-sensors", "home-automation", "daikin", "asyncio"]
-authors = [{ name = "Alex Laird", email = "contact@alexlaird.com" }]
-maintainers = [{ name = "Alex Laird", email = "contact@alexlaird.com" }]
+authors = [{ name = "Inert Labs, LLC", email = "contact@inertlabs.io" }]
+maintainers = [{ name = "Inert Labs, LLC", email = "contact@inertlabs.io" }]
 requires-python = ">=3.11"
 dependencies = [
     "aiohttp>=3.9"
@@ -36,10 +36,10 @@ dev = [
 ]
 
 [project.urls]
-Changelog = "https://github.com/alexdlaird/pyhearth/blob/main/CHANGELOG.md"
-Documentation = "https://github.com/alexdlaird/pyhearth#readme"
+Changelog = "https://github.com/inertlabs/pyhearth/blob/main/CHANGELOG.md"
+Documentation = "https://github.com/inertlabs/pyhearth#readme"
 Sponsor = "https://github.com/sponsors/alexdlaird"
-"Source Code" = "https://github.com/alexdlaird/pyhearth"
+"Source Code" = "https://github.com/inertlabs/pyhearth"
 
 [tool.setuptools]
 package-dir = { pyhearth = "pyhearth" }

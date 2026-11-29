@@ -16,7 +16,7 @@ body:
     options:
     - label: I have written a descriptive issue title
       required: true
-    - label: I have searched [`pyhearth`'s documentation](https://github.com/alexdlaird/pyhearth#readme) for an answer
+    - label: I have searched [`pyhearth`'s documentation](https://github.com/inertlabs/pyhearth#readme) for an answer
       required: true
     - label: I have searched [Issues](issues?q=is%3Aissue) to see if the bug has already been reported
       required: true
