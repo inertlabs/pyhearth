@@ -67,3 +67,4 @@ the [Contribution Guide](https://github.com/inertlabs/pyhearth/blob/main/CONTRIB
 
 Want to contribute financially? If you've found `pyhearth` useful, [sponsorship](https://github.com/sponsors/alexdlaird)
 would also be greatly appreciated!
+
