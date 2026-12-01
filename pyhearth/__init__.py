@@ -1,4 +1,3 @@
-__copyright__ = "Copyright (c) 2026 Inert Labs, LLC"
-__license__ = "MIT"
+# SPDX-License-Identifier: MIT
 __version__ = "1.1.4"
 __muppets__ = "no strings attached"
