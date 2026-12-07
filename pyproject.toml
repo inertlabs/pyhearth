@@ -52,7 +52,7 @@ version = { attr = "pyhearth.__version__" }
 
 [tool.coverage.run]
 omit = [
-    "venv/**",
+    ".venv/**",
     "*/tests/**"
 ]
 
@@ -79,4 +79,4 @@ strict = true
 [tool.flake8]
 max-line-length = 119
 statistics = true
-exclude = "venv/*,build/*,dist/*,.egg-info/*"
+exclude = ".venv/*,build/*,dist/*,.egg-info/*"
